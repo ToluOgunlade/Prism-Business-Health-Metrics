@@ -1,40 +1,19 @@
-# Overview
-The project focused on developing and analysing key performance indicators (KPIs) to evaluate Prism's business health and identify growth opportunities. It covered various metrics that directly impact operational and financial performance.
+## Objective
+Build a KPI dashboard for Prism following its acquisition by Quadrangle, to give management a unified platform for tracking business performance and making data-driven decisions.
 
-Metrics Analysed
-Conversion Rate:
+## Approach
+1. Collected and cleaned sales and marketing data for 2020–2021.
+2. Calculated and compared key performance indicators, focusing on revenue and return on ad spend (ROAS), alongside conversion rate, click-through rate, retention, gross profit margin and items sold.
+3. Analysed advertising performance across Google Ads, Meta Ads and RTB House.
+4. Built a Power BI dashboard to present performance trends and recommendations to stakeholders.
 
-Measured the percentage of users who completed desired actions, such as purchases, from total website visits.
-Identified trends to improve user experience and marketing strategies.
-Click-Through Rate (CTR):
+## Results
+- Revenue spiked in November–December 2021, growing by over £0.8 million across those months, driven by Black Friday promotions, which also delivered the highest sales volume of the year.
+- Google Ads delivered the highest ROAS of the advertising platforms, particularly during mid-summer.
+- Meta Ads underperformed on conversions despite high ad spend and click-through rates, indicating a need for optimisation.
+- Recommended increasing Black Friday investment in Google Ads, improving Meta ad targeting and messaging, introducing time-limited offers, and reviewing best- and worst-performing products. We estimated a 15% increase in Black Friday Google Ads budget could drive around 20% additional revenue.
 
-Analysed user engagement with marketing campaigns, particularly email and digital ads.
-Used this metric to optimise content relevance and ad placements.
-Return on Ad Spend (ROAS):
-
-Evaluated the effectiveness of marketing campaigns by comparing revenue generated to the cost of ads.
-Helped refine allocation of marketing budgets.
-Retention Rate:
-
-Measured the percentage of returning customers over time.
-Used to assess customer loyalty and the effectiveness of the loyalty scheme.
-Organic Users:
-
-Tracked traffic from unpaid sources like search engines.
-Assessed SEO performance and content strategy effectiveness.
-Revenue:
-
-Monitored overall income generated from sales.
-Provided insights into seasonal trends and pricing strategies.
-Gross Profit Margin:
-
-Calculated profitability after accounting for costs of goods sold (COGS).
-Used to evaluate pricing, supply chain efficiency, and overall financial health.
-Total Items Sold:
-
-Tracked volume of products sold.
-Correlated with marketing campaigns and sales promotions to evaluate impact.
-Approach
-SQL: Extracted, cleaned, and queried raw data from databases to calculate and compare KPIs over various timeframes.
-Power BI: Built dynamic dashboards to visualise metrics, enabling stakeholders to track performance in real-time.
-Insights Generation: Provided actionable insights to improve strategies in marketing, operations, and customer retention.
+## Tools
+- SQL
+- Excel
+- Power BI
